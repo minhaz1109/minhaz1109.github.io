@@ -225,6 +225,70 @@ h2 {
   color: var(--accent);
 }
 
+/* ===== Stack (code block) ===== */
+.code-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 32px;
+  font-family: var(--mono);
+  font-size: 15px;
+  overflow-x: auto;
+}
+
+.code-block p {
+  margin: 0;
+  line-height: 2;
+  white-space: nowrap;
+}
+
+.indent  { padding-left: 28px; }
+.keyword { color: #d2a8ff; }
+.str     { color: #a5d6ff; }
+
+/* ===== Contact ===== */
+.contact-text {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  padding: 14px 22px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: var(--mono);
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.btn:hover {
+  border-color: var(--accent);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+/* ===== Footer ===== */
+footer {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 28px 48px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+
 /* ===== 7. Phone-er jonno ===== */
 @media (max-width: 700px) {
   .profile-photo {
