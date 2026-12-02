@@ -291,11 +291,22 @@ footer {
 
 /* ===== 7. Phone-er jonno ===== */
 @media (max-width: 700px) {
+  .nav-links {
+    gap: 8px 20px;
+  }
+
+  .hero {
+    padding-top: 16px;
+    gap: 24px;
+  }
+
   .profile-photo {
     order: -1;
     width: 160px;
     height: 160px;
+    margin: 0 auto;
   }
+
   .terminal-body {
     padding: 20px;
   }
