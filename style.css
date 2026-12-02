@@ -1,0 +1,162 @@
+/* ===== 1. Color gula ek jaygay ===== */
+:root {
+  --bg: #0d1117;
+  --surface: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #3fb950;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+/* ===== 2. Puro page ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* ===== 3. Navigation ===== */
+nav {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--muted);
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* ===== 4. Hero layout ===== */
+.hero {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 48px 28px 80px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* ===== 5. Terminal window ===== */
+.terminal {
+  flex: 1 1 560px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red    { background: #f85149; }
+.yellow { background: #d29922; }
+.green  { background: #3fb950; }
+
+.terminal-title {
+  margin-left: 12px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.terminal-body {
+  padding: 32px;
+  font-family: var(--mono);
+}
+
+.cmd {
+  margin: 0;
+  font-size: 16px;
+}
+
+.prompt {
+  color: var(--accent);
+}
+
+h1 {
+  margin: 8px 0 24px;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.about {
+  margin: 8px 0 24px;
+  max-width: 640px;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.status {
+  margin: 8px 0 0;
+  color: var(--accent);
+}
+
+/* ===== 6. Profile photo ===== */
+.profile-photo {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  flex-shrink: 0;
+}
+
+/* ===== 7. Phone-er jonno ===== */
+@media (max-width: 700px) {
+  .profile-photo {
+    order: -1;
+    width: 160px;
+    height: 160px;
+  }
+  .terminal-body {
+    padding: 20px;
+  }
+}
