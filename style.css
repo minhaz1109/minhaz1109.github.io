@@ -310,4 +310,15 @@ footer {
   .terminal-body {
     padding: 20px;
   }
+    .contact-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 12px 8px;
+    font-size: 13px;
+    text-align: center;
+  }
 }
